@@ -1,0 +1,18 @@
+torch>=2.0
+torchvision
+timm==1.0.9
+transformers==4.27.0
+huggingface_hub>=0.19
+omegaconf
+mmh3
+pandas
+scikit-learn
+Pillow
+numpy
+tqdm
+tensorboard
+# Optional Q-Former dependency set:
+# pip install -e '.[qformer]'
+#
+# Optional ONNX / TensorFlow export dependency set:
+# pip install -e '.[deploy]'

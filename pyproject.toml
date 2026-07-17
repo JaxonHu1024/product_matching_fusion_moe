@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "product_matching_fusion_moe"
+version = "0.1.0"
+description = "Multi-modal product-matching (same-product discrimination) model for image search relevance (fusion + MoE scoring)."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Product Matching Fusion MoE authors" }]
+keywords = ["product-matching", "image-search", "multimodal", "mixture-of-experts", "pytorch"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+]
+dependencies = [
+    "torch>=2.0",
+    "torchvision",
+    "timm==1.0.9",
+    "transformers==4.27.0",
+    "huggingface_hub>=0.19",
+    "omegaconf",
+    "mmh3",
+    "pandas",
+    "scikit-learn",
+    "Pillow",
+    "numpy",
+    "tqdm",
+    "tensorboard",
+]
+
+[project.optional-dependencies]
+qformer = ["loralib", "salesforce-lavis"]
+deploy = [
+    "onnx",
+    "onnxruntime",
+    "onnx-tf",
+    "onnxconverter-common",
+    "tensorflow",
+]
+
+[tool.setuptools.package-data]
+"lmm_tokenizer" = ["*.json", "*.model"]
+"models.qformer_model" = ["*.json"]
+
+[tool.setuptools.packages.find]
+include = ["models*", "dataloader*", "utils*", "train*", "eval*", "deploy*", "lmm_tokenizer*"]

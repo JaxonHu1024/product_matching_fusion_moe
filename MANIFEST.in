@@ -1,0 +1,8 @@
+include LICENSE
+include NOTICE
+include THIRD_PARTY_LICENSES.md
+include SECURITY.md
+include README.md
+include README_zh.md
+recursive-include lmm_tokenizer *.json *.model
+recursive-include models/qformer_model *.json

@@ -1,0 +1,30 @@
+Product Matching Fusion MoE
+Copyright (c) The Product Matching Fusion MoE authors.
+
+This distribution includes and adapts portions of third-party open-source
+software and model assets. Their applicable license notices are preserved in
+`THIRD_PARTY_LICENSES.md`.
+
+- ALBEF / BLIP-2 / LAVIS (Salesforce, BSD-3-Clause)
+    Q-Former and related multi-modal components under
+    `models/qformer_model/` and `models/correlation_model/med.py`.
+
+- timm - PyTorch Image Models (Ross Wightman, Apache-2.0)
+    Portions of `models/vit_albef.py` and `models/distilled_vit.py`, and
+    image backbones (ConvNeXt, ViT, DINOv2 ViT-B/14) created via `timm`.
+
+- Hugging Face Transformers (Apache-2.0)
+    BERT / tokenizer components.
+
+- DINOv2 (Meta Platforms, Apache-2.0)
+    DINOv2 backbones are loaded through `timm`; this repository does not
+    vendor the upstream DINOv2 source tree.
+
+- RepVGG (DingXiaoH, MIT)
+    `models/repvgg.py` and `models/repvgg_deploy.py`.
+
+- XLM-R tokenizer assets (Facebook, MIT)
+    `lmm_tokenizer/`.
+
+The Apache-2.0 license for this project and Apache-2.0-derived portions is
+available in `LICENSE`.
